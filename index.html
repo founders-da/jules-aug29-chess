@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Chess</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="customization-modal" class="modal-overlay">
+        <div class="modal-content">
+            <h2>Customize Your Army</h2>
+            <div id="customization-players">
+                <div class="player-customization" id="white-customization">
+                    <h3>White's Army (Points: <span id="white-points-available">20</span>)</h3>
+                    <div class="pieces-container" id="white-pieces-container"></div>
+                </div>
+                <div class="player-customization" id="black-customization">
+                    <h3>Black's Army (Points: <span id="black-points-available">20</span>)</h3>
+                    <div class="pieces-container" id="black-pieces-container"></div>
+                </div>
+            </div>
+            <button id="start-game-btn">Start Game</button>
+        </div>
+    </div>
+    <h1>Custom Chess</h1>
+    <div id="game-container">
+        <div id="chessboard"></div>
+        <div id="game-info">
+            <h2>Game Info</h2>
+            <div id="player-turn">Turn: White</div>
+            <div id="points-white">White's Points: 0</div>
+            <div id="points-black">Black's Points: 0</div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
